@@ -5,7 +5,7 @@ include src/qt/qt6/qt6-conf.mk
 PKG := qt6-qt5compat
 $(eval $(QT6_METADATA))
 
-$(PKG)_CHECKSUM := 32f47f68de1299d48faf02858be66fd708ee1273b1579e4fad474e7e728318b5
+$(PKG)_CHECKSUM := 54b9c84bff34b423dd8c472862ce1009753ff505e418b4ef33907416da16b82e
 $(PKG)_DEPS     := cc qt6-conf qt6-qtbase qt6-qtshadertools
 
 QT6_PREFIX   = '$(PREFIX)/$(TARGET)/$(MXE_QT6_ID)'
