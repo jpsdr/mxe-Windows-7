@@ -5,7 +5,7 @@ include src/qt/qt6/qt6-conf.mk
 PKG := qt6-qthttpserver
 $(eval $(QT6_METADATA))
 
-$(PKG)_CHECKSUM := 792be98dd979a3f1cf42477139321a8999a648b7e7ad041ae133965c3cc35f65
+$(PKG)_CHECKSUM := 2b3f5f6fd1ed6f91ad573bfa0d84ee8c35acf99096b2d7bb9ae31c52bba8c92c
 $(PKG)_DEPS     := cc qt6-conf qt6-qtbase qt6-qtwebsockets
 
 QT6_PREFIX   = '$(PREFIX)/$(TARGET)/$(MXE_QT6_ID)'

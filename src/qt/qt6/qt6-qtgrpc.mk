@@ -5,7 +5,7 @@ include src/qt/qt6/qt6-conf.mk
 PKG := qt6-qtgrpc
 $(eval $(QT6_METADATA))
 
-$(PKG)_CHECKSUM := 052fa489d1c45b9df27319ee614f1534e49c9103a8b504024ab7e2c9e5b0849b
+$(PKG)_CHECKSUM := e953654b8e45499cb0b419584af9d14f8fe8f5b0664209e59910904b5b016d89
 $(PKG)_DEPS     := cc qt6-conf qt6-qtbase
 
 # Provides the Qt6::Protobuf and Qt6::Grpc runtime libraries. The code
